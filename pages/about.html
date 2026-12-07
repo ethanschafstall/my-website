@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website – About</title>
+  <!-- This file is INSIDE the "pages" folder.
+       "../" means: go UP one folder (back to the root), then into css/ -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <img src="../assets/images/logo.svg" alt="Logo" class="logo">
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="broken.html">Broken page 💥</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>About</h1>
+    <p class="path-hint">I am <code>pages/about.html</code>. I'm one folder deeper, so I need <code>../</code> to go back up.</p>
+
+    <section>
+      <h2>Same files, different paths</h2>
+      <table>
+        <tr><th>File</th><th>From index.html</th><th>From pages/about.html</th></tr>
+        <tr><td>CSS</td><td><code>css/style.css</code></td><td><code>../css/style.css</code></td></tr>
+        <tr><td>Image</td><td><code>assets/images/banner.jpg</code></td><td><code>../assets/images/banner.jpg</code></td></tr>
+        <tr><td>PDF</td><td><code>assets/docs/course-notes.pdf</code></td><td><code>../assets/docs/course-notes.pdf</code></td></tr>
+        <tr><td>Other page</td><td><code>pages/about.html</code></td><td><code>about.html</code> (same folder!)</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <img src="../assets/images/banner.jpg" alt="Blue banner with an orange square" class="banner">
+      <p><a href="../assets/docs/course-notes.pdf" target="_blank">Course notes (PDF)</a></p>
+    </section>
+
+    <section>
+      <button id="hello-btn">Click me</button>
+      <p id="js-output">The JS works here too thanks to ../js/main.js</p>
+    </section>
+  </main>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

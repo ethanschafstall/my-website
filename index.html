@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website – Home</title>
+  <!-- index.html is at the ROOT, so paths start directly with the folder name -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/images/logo.svg" alt="Logo" class="logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="pages/about.html">About</a>
+      <a href="pages/broken.html">Broken page 💥</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Welcome to my website</h1>
+    <p class="path-hint">I am <code>index.html</code>, at the root of the project.</p>
+
+    <section>
+      <h2>🖼️ Image</h2>
+      <img src="assets/images/banner.jpg" alt="Blue banner with an orange square" class="banner">
+      <p><code>src="assets/images/banner.jpg"</code></p>
+    </section>
+
+    <section>
+      <h2>🔊 Audio</h2>
+      <audio controls src="assets/audio/bell.mp3"></audio>
+      <p><code>src="assets/audio/bell.mp3"</code></p>
+    </section>
+
+    <section>
+      <h2>🎬 Video</h2>
+      <video controls width="320" src="assets/videos/demo.mp4"></video>
+      <p><code>src="assets/videos/demo.mp4"</code></p>
+    </section>
+
+    <section>
+      <h2>📄 PDF document</h2>
+      <a href="assets/docs/course-notes.pdf" target="_blank">Open the course notes (PDF)</a>
+      <p><code>href="assets/docs/course-notes.pdf"</code></p>
+    </section>
+
+    <section>
+      <h2>⚙️ JavaScript</h2>
+      <button id="hello-btn">Click me</button>
+      <p id="js-output">If JavaScript is linked correctly, the button will work.</p>
+    </section>
+  </main>
+
+  <!-- Scripts go at the end of body so the HTML is loaded first -->
+  <script src="js/main.js"></script>
+</body>
+</html>

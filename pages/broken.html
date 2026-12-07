@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website – Broken on purpose</title>
+  <!-- ❌ MISTAKE 1: forgot "../" — the browser looks for pages/css/style.css, which doesn't exist.
+       Result: the page has NO style. -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>💥 This page is broken on purpose</h1>
+  <p>Open the developer tools (F12) → <b>Console</b> tab to see the errors (404 / ERR_FILE_NOT_FOUND).
+     Your mission: fix every path on this page so it looks like the About page.</p>
+
+  <h2>Mistake 2: absolute path from someone's computer</h2>
+  <!-- ❌ Works ONLY on the computer of the person who wrote it. -->
+  <img src="C:\Users\Alex\Desktop\my-website\assets\images\banner.jpg" alt="Banner (broken)" width="300">
+
+  <h2>Mistake 3: wrong capital letter</h2>
+  <!-- ❌ "Banner.jpg" ≠ "banner.jpg". Windows often forgives this, a web server (Linux) does NOT. -->
+  <img src="../assets/images/Banner.jpg" alt="Banner (broken)" width="300">
+
+  <h2>Mistake 4: space and wrong folder name</h2>
+  <!-- ❌ The folder is "docs", not "documents" -->
+  <p><a href="../assets/documents/course-notes.pdf">Course notes (PDF)</a></p>
+
+  <h2>Mistake 5: starts with "/"</h2>
+  <!-- ❌ "/" means "root of the DISK" when opened as a file (file:///),
+       but "root of the SITE" on a web server. Behaves differently depending on how you open the page! -->
+  <audio controls src="/assets/audio/bell.mp3"></audio>
+
+  <p><a href="../index.html">← Back to home</a> (this link is correct 😉)</p>
+
+  <!-- ❌ MISTAKE 6: backslashes and wrong folder -->
+  <script src="..\script\main.js"></script>
+</body>
+</html>
